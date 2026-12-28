@@ -1,0 +1,7 @@
+Retour d’expérience
+
+Au cours de cet exercice d’initialisation et de gestion de dépôt Git, la principale difficulté rencontrée concernait la manipulation des branches sur un dépôt fraîchement créé ainsi que la confusion entre la branche courante et le nom de la branche cible. Avant le premier commit, la commande git branch ne renvoyait rien et les tentatives de renommage ou de création de branche échouaient avec l’erreur not a valid object name. Par ailleurs, une erreur de frappe lors de la création de branche m’a amené à enregistrer un commit sur une branche nommée checkout au lieu de la branche de fonctionnalité prévue, et un git push sans option a été rejeté faute de branche amont (upstream) configurée.
+
+Pour résoudre ces blocages, j’ai pris l’habitude de vérifier systématiquement l’état du dépôt avec git status et git branch avant chaque action. J’ai créé un commit initial pour matérialiser la branche principale main, renommé la branche erronée avec git branch -m, puis publié la branche distante explicitement via git push -u origin.
+
+La pratique DevOps essentielle que je retiens est l’isolation du travail dans des branches dédiées combinée à des commits atomiques et explicites, ce qui garantit un historique propre, lisible et facile à auditer.
